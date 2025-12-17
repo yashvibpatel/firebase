@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Firebase Dynamic Website</title>
+</head>
+<body>
+
+  <h2>Firebase Dynamic Website</h2>
+  <input id="name" placeholder="Enter your name">
+  <button onclick="show()">Submit</button>
+  <p id="output"></p>
+
+  <script>
+    function show() {
+      let name = document.getElementById("name").value;
+      document.getElementById("output").innerText =
+      "Hello " + name + ", this is a dynamic website!";
+    }
+  </script>
+
+</body>
+</html>
